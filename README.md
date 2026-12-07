@@ -1,6 +1,6 @@
-# Hi 👋, I'm Domen Koder
+# Hi 👋, I'm Domen
 
-### A CS student
+### A highschool senior studying CS
 
 - 📫 Reach me at **domen@domenkoder.com**
 
